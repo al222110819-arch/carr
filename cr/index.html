@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Libre Mercado</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">LibreMercado</div>
+            <input type="text" placeholder="Buscar productos, marcas y más...">
+            <div class="user-menu">
+                <a href="registro.html">Crea tu cuenta</a>
+                <a href="login.html">Ingresa</a>
+                <button id="cart-btn">🛒 Carrito (<span id="cart-count">0</span>)</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="carousel">
+            <div class="carousel-container">
+                <div class="slide active">🔥 ¡OFERTA RELÁMPAGO: 50% DCTO EN TECH!</div>
+                <div class="slide">🚚 Envíos gratis en compras mayores a $299</div>
+            </div>
+        </section>
+
+        <section class="products-grid" id="product-list">
+            </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <h3>Tu Carrito</h3>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="cart-total">0</span></p>
+            <button onclick="checkout()">Finalizar Compra</button>
+            <button onclick="closeCart()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
